@@ -1,0 +1,50 @@
+Screenshot Palette — Installation Guide
+========================================
+
+A tiny Mac app that shows your recent screenshots in a floating palette.
+Press Ctrl+Option+S anywhere to open it, click a screenshot to copy it.
+
+
+INSTALL (takes 30 seconds)
+--------------------------
+
+1. Unzip "ScreenshotPalette-v1.0.0.zip"
+2. Drag "ScreenshotPalette.app" into your Applications folder
+3. Right-click the app and select "Open" (required first time since it's unsigned)
+4. Click "Open" in the macOS Gatekeeper dialog
+5. A small camera icon will appear in your menu bar (top right)
+6. macOS will ask for Accessibility permission:
+   → Go to System Settings → Privacy & Security → Accessibility
+   → Find "Screenshot Palette" and toggle it ON
+   → This is needed for the Ctrl+Option+S shortcut to work globally
+7. (Optional) It may also ask for Photos access — say Yes if you want to
+   see screenshots from your iPhone/iPad via iCloud Photos
+
+
+HOW TO USE
+----------
+
+• Press Ctrl+Option+S from any app to open the palette
+• Click any screenshot to copy it to your clipboard, then Cmd+V to paste
+• Hover over a screenshot and click the X to delete it (moves to Trash)
+• Use the "Photos" toggle switch in the bottom right to show/hide
+  screenshots from your iPhone/iPad via iCloud Photos
+• Press Escape or click X to close the palette
+
+
+NOTES
+-----
+
+• Works with macOS 14 (Sonoma) and later
+• The app runs in your menu bar — no Dock icon, stays out of your way
+• It watches your screenshot folder and updates automatically
+• If you save screenshots somewhere other than Desktop, it picks that up too
+• Fully native, no internet connection needed
+
+
+TO UNINSTALL
+------------
+
+1. Quit the app from the menu bar icon → Quit Screenshot Palette
+2. Delete it from your Applications folder
+3. Optionally remove its Accessibility permission in System Settings
